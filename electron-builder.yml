@@ -1,0 +1,13 @@
+appId: com.flexapi.app
+productName: FlexAPI
+directories:
+  output: release
+files:
+  - dist/**/*
+  - dist-electron/**/*
+win:
+  target: portable
+  icon: assets/icons/logo.ico
+mac:
+  target: zip
+  icon: assets/icons/logo.icns
